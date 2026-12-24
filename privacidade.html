@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade · Lima Studio</title>
+<link rel="icon" href="icone.svg">
+<style>
+  :root { --fundo: #0b0d0a; --texto: #eef2e8; --texto-2: #a9b2a0; --lima: #c6ff3d; --linha: #23281f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 48px; }
+  .marca { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 20px; color: inherit; text-decoration: none; }
+  .marca img { width: 36px; height: 36px; }
+  .marca span { color: var(--lima); }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 40px 0 6px; }
+  .data { color: var(--texto-2); font-size: 14px; margin: 0 0 24px; }
+  h2 { font-size: 20px; margin: 34px 0 6px; }
+  p, li { color: var(--texto-2); }
+  strong { color: var(--texto); }
+  a { color: var(--lima); }
+  ul { padding-left: 20px; }
+  footer { border-top: 1px solid var(--linha); margin-top: 56px; padding-top: 20px; font-size: 14px; color: var(--texto-2); display: flex; gap: 18px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <a class="marca" href="./"><img src="icone.svg" alt=""> Lima <span>Studio</span></a>
+  <h1>Política de Privacidade</h1>
+  <p class="data">Última atualização: 24 de dezembro de 2026</p>
+
+  <p>Esta política explica como o <strong>Lima Studio</strong>, ferramenta interna da <strong>Lima Production</strong>, trata os dados das contas Google e dos canais do YouTube conectados a ele.</p>
+
+  <h2>1. Quem somos</h2>
+  <p>Lima Production, produtora de vídeo em Rondônia, Brasil. Contato: <a href="mailto:mdecifrado@gmail.com">mdecifrado@gmail.com</a>.</p>
+
+  <h2>2. Serviços da API do YouTube</h2>
+  <p>O Lima Studio usa os <strong>Serviços da API do YouTube</strong>. Ao conectar um canal, você também aceita os <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Termos de Serviço do YouTube</a>, e o uso dos seus dados segue também a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+
+  <h2>3. Quais dados acessamos</h2>
+  <p>Na conexão de um canal, pedimos apenas estas permissões:</p>
+  <ul>
+    <li><strong>youtube.upload</strong>: enviar vídeos para o canal.</li>
+    <li><strong>youtube.force-ssl</strong>: definir a miniatura e a legenda dos vídeos que o próprio app enviou, e ler o nome, o ID e a foto do canal para mostrá-lo na lista de canais conectados.</li>
+  </ul>
+  <p>Não lemos e-mails, contatos, comentários, dados de faturamento nem estatísticas do canal.</p>
+
+  <h2>4. Como usamos esses dados</h2>
+  <ul>
+    <li>Para enviar e agendar os vídeos que a própria equipe produziu, só quando alguém clica em "Enviar para o YouTube".</li>
+    <li>Para mostrar qual canal está conectado.</li>
+  </ul>
+  <p>Não usamos os dados para publicidade, não os vendemos e não criamos perfis de usuários.</p>
+
+  <h2>5. Onde os dados ficam guardados</h2>
+  <p>O Lima Studio roda no computador da produtora, sem servidor próprio na internet. A autorização de cada canal (token de atualização) fica no <strong>Keychain do macOS</strong>, que é criptografado. O nome, o ID e o endereço da foto do canal ficam num arquivo local do app. Os vídeos vão direto do computador para o YouTube.</p>
+
+  <h2>6. Compartilhamento</h2>
+  <p>Não compartilhamos dados das contas Google ou do YouTube com terceiros. Eles só trafegam entre o computador da produtora e os servidores do Google.</p>
+
+  <h2>7. Por quanto tempo guardamos</h2>
+  <p>A autorização de um canal fica guardada até ele ser removido em Ajustes do Lima Studio ou até o acesso ser revogado no Google. Ao remover o canal, apagamos o token e os dados do canal no mesmo momento.</p>
+
+  <h2>8. Como revogar o acesso</h2>
+  <p>A qualquer momento, em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a> (as configurações de segurança da Conta Google), ou removendo o canal no Lima Studio. Para pedir a exclusão de qualquer dado, escreva para <a href="mailto:mdecifrado@gmail.com">mdecifrado@gmail.com</a>.</p>
+
+  <h2>9. Uso limitado</h2>
+  <p>O uso e a transferência, para qualquer outro app, das informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+  <h2>10. Alterações</h2>
+  <p>Quando esta política mudar, a data no topo desta página será atualizada.</p>
+
+  <footer><span>© 2026 Lima Production</span><a href="./">Início</a><a href="termos.html">Termos</a></footer>
+</main>
+</body>
+</html>
