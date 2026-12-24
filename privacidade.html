@@ -29,7 +29,7 @@
   <h1>Política de Privacidade</h1>
   <p class="data">Última atualização: 24 de dezembro de 2026</p>
 
-  <p>Esta política explica como o <strong>Lima Studio</strong>, ferramenta interna da <strong>Lima Production</strong>, trata os dados das contas Google e dos canais do YouTube conectados a ele.</p>
+  <p>Esta política explica como o <strong>Lima Studio</strong>, ferramenta interna da <strong>Lima Production</strong>, trata os dados das contas Google, dos canais do YouTube e das contas profissionais do Instagram conectados a ele.</p>
 
   <h2>1. Quem somos</h2>
   <p>Lima Production, produtora de vídeo em Rondônia, Brasil. Contato: <a href="mailto:mdecifrado@gmail.com">mdecifrado@gmail.com</a>.</p>
@@ -37,13 +37,21 @@
   <h2>2. Serviços da API do YouTube</h2>
   <p>O Lima Studio usa os <strong>Serviços da API do YouTube</strong>. Ao conectar um canal, você também aceita os <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Termos de Serviço do YouTube</a>, e o uso dos seus dados segue também a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
 
+  <h2>2b. Instagram (Meta)</h2>
+  <p>Para publicar Reels, o Lima Studio usa a API do Instagram com login do Instagram. Ao conectar uma conta, você também aceita os <a href="https://help.instagram.com/581066165581870" target="_blank" rel="noopener">Termos de Uso do Instagram</a> e a <a href="https://privacycenter.instagram.com/policy" target="_blank" rel="noopener">Política de Privacidade da Meta</a>.</p>
+
   <h2>3. Quais dados acessamos</h2>
   <p>Na conexão de um canal, pedimos apenas estas permissões:</p>
   <ul>
     <li><strong>youtube.upload</strong>: enviar vídeos para o canal.</li>
     <li><strong>youtube.force-ssl</strong>: definir a miniatura e a legenda dos vídeos que o próprio app enviou, e ler o nome, o ID e a foto do canal para mostrá-lo na lista de canais conectados.</li>
   </ul>
-  <p>Não lemos e-mails, contatos, comentários, dados de faturamento nem estatísticas do canal.</p>
+  <p>No Instagram, pedimos apenas:</p>
+  <ul>
+    <li><strong>instagram_business_basic</strong>: ler o nome de usuário, o nome, a foto e o tipo da conta, para mostrá-la na lista de contas conectadas.</li>
+    <li><strong>instagram_business_content_publish</strong>: publicar os Reels que a própria equipe produziu, com legenda e capa.</li>
+  </ul>
+  <p>Não lemos e-mails, contatos, mensagens diretas, comentários, dados de faturamento nem estatísticas do canal.</p>
 
   <h2>4. Como usamos esses dados</h2>
   <ul>
@@ -53,16 +61,16 @@
   <p>Não usamos os dados para publicidade, não os vendemos e não criamos perfis de usuários.</p>
 
   <h2>5. Onde os dados ficam guardados</h2>
-  <p>O Lima Studio roda no computador da produtora, sem servidor próprio na internet. A autorização de cada canal (token de atualização) fica no <strong>Keychain do macOS</strong>, que é criptografado. O nome, o ID e o endereço da foto do canal ficam num arquivo local do app. Os vídeos vão direto do computador para o YouTube.</p>
+  <p>O Lima Studio roda no computador da produtora, sem servidor próprio na internet. A autorização de cada canal do YouTube e de cada conta do Instagram (tokens de acesso) fica no <strong>Keychain do macOS</strong>, que é criptografado. O nome, o ID e o endereço da foto do canal ficam num arquivo local do app. Os vídeos vão direto do computador para o YouTube.</p>
 
   <h2>6. Compartilhamento</h2>
-  <p>Não compartilhamos dados das contas Google ou do YouTube com terceiros. Eles só trafegam entre o computador da produtora e os servidores do Google.</p>
+  <p>Não compartilhamos dados das contas Google ou do YouTube com terceiros. Eles só trafegam entre o computador da produtora e os servidores do Google e da Meta. Na conexão de uma conta do Instagram, a página <em>retorno-instagram.html</em> deste site só repassa o código de autorização para o Lima Studio no computador, sem guardar nada.</p>
 
   <h2>7. Por quanto tempo guardamos</h2>
   <p>A autorização de um canal fica guardada até ele ser removido em Ajustes do Lima Studio ou até o acesso ser revogado no Google. Ao remover o canal, apagamos o token e os dados do canal no mesmo momento.</p>
 
   <h2>8. Como revogar o acesso</h2>
-  <p>A qualquer momento, em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a> (as configurações de segurança da Conta Google), ou removendo o canal no Lima Studio. Para pedir a exclusão de qualquer dado, escreva para <a href="mailto:mdecifrado@gmail.com">mdecifrado@gmail.com</a>.</p>
+  <p>No Instagram: Configurações → Segurança → Apps e sites, ou removendo a conta no Lima Studio. No Google: a qualquer momento, em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a> (as configurações de segurança da Conta Google), ou removendo o canal no Lima Studio. Para pedir a exclusão de qualquer dado, escreva para <a href="mailto:mdecifrado@gmail.com">mdecifrado@gmail.com</a>.</p>
 
   <h2>9. Uso limitado</h2>
   <p>O uso e a transferência, para qualquer outro app, das informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
